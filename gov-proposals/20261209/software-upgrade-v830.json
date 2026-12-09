@@ -1,0 +1,17 @@
+{
+  "messages": [
+    {
+      "plan": {
+        "info": "{\"binaries\":{\"darwin/amd64\":\"https://github.com/bze-alphateam/bze/releases/download/v8.3.0/bzed-darwin-amd64?checksum=sha256:6aacca957b91664af063fdfe3ad6267bf17016a63bc095b6ee1f1755db2eee98\",\"darwin/arm64\":\"https://github.com/bze-alphateam/bze/releases/download/v8.3.0/bzed-darwin-arm64?checksum=sha256:3adc19d7139ede448a937a0708d65157b5b3fb6ac3d9d442bf0209e4d41749fe\",\"linux/amd64\":\"https://github.com/bze-alphateam/bze/releases/download/v8.3.0/bzed-linux-amd64?checksum=sha256:19ed4a7ae515cd0c53fbe47d2f299dcbe4d2962b7ce6f7a9138b584883f6a1c3\",\"linux/arm64\":\"https://github.com/bze-alphateam/bze/releases/download/v8.3.0/bzed-linux-arm64?checksum=sha256:716885f0fd13a777dd959f9612e36c4b1f90cc7bad182c9d441499c923a52ca4\"},\"tag\":\"v8.3.0\"}",
+        "name": "v8.3.0",
+        "height": 26010000
+      },
+      "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
+      "authority": "bze10d07y265gmmuvt4z0w9aw880jnsr700j8xlwyy"
+    }
+  ],
+  "title": "Upgrade network to v8.3.0",
+  "summary": "If passed, this proposal will upgrade the blockchain to version 8.3.0. # v8.3.0 Upgrade Summary\n\nValidators must build with Go 1.26.11. Dependencies: Cosmos SDK v0.50.15 → v0.53.9, CometBFT v0.38.27 and ibc-go v8.8.0 → v10.7.0. New stores: `dao`, `ratelimit`, `guardian`. Removed stores: `capability`, `feeibc`, `group`, `nft`. Existing config files keep working unchanged.\n\n## Highlights\n\n- **DAOs**: new `x/dao` module for on-chain organisations with their own treasury, voted by a fixed member list or by the stakers of staking rewards.\n- **Guardian**: new `x/guardian` module with emergency switches (halt DEX denoms, disable message types, close an IBC channel, pause automation, halt the chain), all also available to governance.\n- **IBC rate limiting**: the `ibc-apps` rate-limiting module is wired into the transfer stack.\n- **TradeBin**: order book orders execute inside their own transaction instead of an EndBlock queue; pools keep a moving-average price that protects protocol fee swaps against manipulation; governance can update pool fees.\n- **TokenFactory**: tokens can permanently disable minting, and admins can set a community pool address, a transfer fee and a gas surcharge.\n- **Hardening**: canonical amount checks, bounded end-block processing and many smaller fixes listed in the release notes.\n\n## Account migration\n\nBy approving this proposal, governance also approves the account migration in the upgrade handler. It recovers an address created through the Google sign-in of Keplr (Web3Auth) that belongs to Stefan Victor, the BZE Alpha Team leader, by moving everything it holds at the upgrade height to a new address he controls.\n\n## Full Release Notes\n\nFull release notes: https://github.com/bze-alphateam/bze/releases/tag/v8.3.0",
+  "expedited": false,
+  "deposit": "100000000000ubze"
+}
