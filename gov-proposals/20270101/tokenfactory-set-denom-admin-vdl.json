@@ -1,0 +1,15 @@
+{
+  "messages": [
+    {
+      "@type": "/bze.tokenfactory.MsgSetDenomAdmin",
+      "authority": "bze10d07y265gmmuvt4z0w9aw880jnsr700j8xlwyy",
+      "denom": "factory/bze13gzq40che93tgfm9kzmkpjamah5nj0j73pyhqk/uvdl",
+      "new_admin": "bze1xv5cjjf4lmfn2akksfel9e5q3kuufd62qugncgswz75nr8mr3qysyz5k8w"
+    }
+  ],
+  "metadata": "",
+  "deposit": "100000000000ubze",
+  "title": "Make the VDL Group DAO the admin of the Vidulum (VDL) token",
+  "summary": "The Vidulum (VDL) token has no admin: it was renounced in the past, so nobody can update the token's details or branding any more.\n\nIf passed, this proposal sets the VDL Group DAO as the admin of the VDL token.\n\n- Token: factory/bze13gzq40che93tgfm9kzmkpjamah5nj0j73pyhqk/uvdl\n- New admin: bze1xv5cjjf4lmfn2akksfel9e5q3kuufd62qugncgswz75nr8mr3qysyz5k8w (VDL Group, DAO 2)\n\nVDL Group is a DAO voted by VDL stakers and it has no admin of its own, so from then on every change to the token is decided by a vote of VDL stakers. The DAO will be able to update the token's metadata and branding and the look of its community page.\n\nMinting stays disabled for VDL: this proposal does not change the supply and the new admin cannot mint.",
+  "expedited": false
+}
