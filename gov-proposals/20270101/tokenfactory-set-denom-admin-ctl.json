@@ -1,0 +1,15 @@
+{
+  "messages": [
+    {
+      "@type": "/bze.tokenfactory.MsgSetDenomAdmin",
+      "authority": "bze10d07y265gmmuvt4z0w9aw880jnsr700j8xlwyy",
+      "denom": "factory/bze1972aqfzdg29ugjln74edx0xvcg4ehvysjptk77/CTL",
+      "new_admin": "bze1fsv8555ywhurwvf60srv04656erguqs5z9e0x0a0x426kpnn445sgck0e5"
+    }
+  ],
+  "metadata": "",
+  "deposit": "100000000000ubze",
+  "title": "Make the CTL Council DAO the admin of the CryptoTrtl (CTL) token",
+  "summary": "The CryptoTrtl (CTL) token has no admin: it was renounced in the past, so nobody can update the token's details or branding any more.\n\nIf passed, this proposal sets the CTL Council DAO as the admin of the CTL token.\n\n- Token: factory/bze1972aqfzdg29ugjln74edx0xvcg4ehvysjptk77/CTL\n- New admin: bze1fsv8555ywhurwvf60srv04656erguqs5z9e0x0a0x426kpnn445sgck0e5 (CTL Council, DAO 1)\n\nCTL Council is a DAO voted by CTL stakers and it has no admin of its own, so from then on every change to the token is decided by a vote of CTL stakers. The DAO will be able to update the token's metadata and branding and the look of its community page.\n\nMinting stays disabled for CTL: this proposal does not change the supply and the new admin cannot mint.",
+  "expedited": false
+}
